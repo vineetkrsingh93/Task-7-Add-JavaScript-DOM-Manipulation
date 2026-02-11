@@ -1,0 +1,155 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Arial, sans-serif;
+background: #eef2f7;
+color: #1f2937;
+}
+
+/* HEADER */
+.header {
+background: #ffffff;
+padding: 25px;
+border-bottom: 3px solid #2563eb;
+}
+
+.header h1 {
+color: #2563eb;
+font-size: 28px;
+}
+
+.header p {
+color: #4b5563;
+margin-top: 5px;
+}
+
+/* NAVBAR */
+.nav-list {
+list-style: none;
+display: flex;
+gap: 25px;
+margin-top: 15px;
+}
+
+.nav-list a {
+text-decoration: none;
+color: #2563eb;
+font-weight: 600;
+padding-bottom: 5px;
+}
+
+.nav-list a.active {
+border-bottom: 2px solid #2563eb;
+}
+
+/* MAIN CONTAINER */
+.container {
+max-width: 1100px;
+margin: 40px auto;
+padding: 20px;
+}
+
+/* FLEX CARD LAYOUT */
+.card-container {
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+justify-content: center;
+}
+
+/* CARD DESIGN */
+.card {
+background: #ffffff;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+flex: 1 1 280px;
+max-width: 320px;
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+/* ABOUT CARD SPECIAL */
+#aboutCard.highlight {
+background: #e0f2fe;
+border: 2px solid #2563eb;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+object-fit: cover;
+margin: 10px 0 15px 0;
+}
+
+/* TEXT */
+.card h2 {
+margin-bottom: 10px;
+color: #111827;
+}
+
+.card p {
+margin-bottom: 10px;
+color: #374151;
+}
+
+/* SKILLS */
+.skills-list {
+padding-left: 18px;
+}
+
+.skills-list li {
+margin-bottom: 6px;
+}
+
+/* BUTTONS */
+button {
+padding: 10px 14px;
+margin-top: 8px;
+border: none;
+border-radius: 6px;
+background: #2563eb;
+color: white;
+cursor: pointer;
+font-weight: 500;
+}
+
+button:hover {
+background: #1e40af;
+}
+
+/* FORM */
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+input, textarea {
+padding: 10px;
+border: 1px solid #cbd5e1;
+border-radius: 6px;
+}
+
+input:focus, textarea:focus {
+outline: none;
+border-color: #2563eb;
+}
+
+/* FOOTER */
+.footer {
+text-align: center;
+margin-top: 40px;
+padding: 20px;
+background: #ffffff;
+border-top: 1px solid #e5e7eb;
+}
